@@ -1,48 +1,39 @@
-# Exercícios gerais
+# Jogo da Void - Template de implementação do Trabalho Prático 2026/2
 
-Este repositório contém os exercícios que serão utilizados durante a disciplina de Programação II :balloon:	
+Neste repositório você encontra o template de código para implementação do Trabalho Prático - Etapa 1 da disciplina de Programação II.
 
-Os exercícios estão dividos por pastas que seguem a mesma ordem do cronograma da disciplina. A intenção que você solucione os exercícios na medida que a disciplina avance, uma vez que a dificuldade vai aumentando.
+Informações relevantes:
 
-___
-:construction: **Nota:** como essa é a segunda turma em que os exercícios serão apresentados desta forma, este repositório está em constante construção. Possíveis problemas podem ser reportados em sala de aula.
-___
+- O funcionamento deste repositório é idêntico ao fornecido nos [exercícios gerais](https://github.com/prog-II-ufes/exercicios-gerais). Para mais detalhes, consulte as instruções contida no [README daquele repositório](https://github.com/prog-II-ufes/exercicios-gerais).
 
-## Descrição das pastas
-A seguir é oferecido uma breve descrição dos temas de cada uma das pastas:
+- A descrição do projeto está disponível no Clasroom e [neste link para o Drive](https://docs.google.com/document/d/1-viNMOQYeEN5PsWwslaDAKRR-K7MmUXXgnGWwk2NfVA/edit?usp=sharing).
 
-- **01_revisao**: contém os exercícios de revisão de Programação I que será discutido na Aula 01.
+- Instruções de submissão estão disponíveis no Classroom da disciplina.
 
-- **02_recursao**: contém exercícios do tópico de recursão, que será apresentado na Aula 03.
+- É altamente recomendado que vocês criem seus próprios casos para garantir que o código está funcionando corretamente.
 
-- **03_bibliotecas**: contém exercícios dos tópicos de separação de arquivos, modularização e bibliotecas estáticas e dinâmicas. Estes serão abordados nas Aulas 04, 05 e 06.
+- Caso algo seja atualizado no template, vocês serão notificados.
 
-- **04_TAD_simples**: contém exercícios relacionados a Tipos Abstratos de Dados (TAD) sem utilização de alocação dinâmica. Os exercícios estão relacionados às aulas 07 e 08.
 
-- **05_ponteiros**: contém exercícios relacionados a ponteiros, passagem de parâmetro, ponteiros para funções. Estes exercícios também envolvem conceitos de TAD já estudados e serão abordados nas Aulas 09, 10, 11 e 12.
 
-- **06_alocacao_dinamica**: contém exercícios relacionados a alocação dinâmica de memória e estarão relacionados aos conceitos anteriores já abordados. Estes tópicos serão abordados nas Aulas 13, 14, 15, 16 e 17.
+## Implementação de `RolaDado()`
+A funçao que executa a rolagem do dado tem que ser realizada da seguinte forma:
 
-- **07_TAD_opaco**: como o nome sugere, contém exercícios relacionados a construção de TADs opacos. Obviamente, levam em consideração todos os assuntos anteriores. Estes exercícios serão abordados na Aula 18.
+```
+#include "dado.h"
 
-- **07_TAD_genérico**: contém exercícios relacionados a construção de TADs genéricos. Obviamente, levam em consideração todos os assuntos anteriores. Estes exercícios serão abordados na Aula 19, 20, 21 e 22.
+#define FACES_DADO 4
 
-- **08_arquivo_binario**: contém exercícios relacionados ao uso de arquivos binarios mesclados com os conceitos anteriores. Serão trabalhados nas aulas 23 e 24.
+// Gerador congruente linear com semente fixa: a sequência é sempre a mesma
+static unsigned int semente = 2026;
 
-## Uso do script de correção
-A partir dos exercícios disponíveis na pasta `03_bibliotecas`, será possível utilizar um script para correção automática dos exercícios. Esse script realiza a correção do código levando em consideração os seguintes aspectos:
+int RolaDado() {
+    semente = semente * 1103515245u + 12345u;
+    return (int)((semente / 65536u) % FACES_DADO) + 1;
+}
+```
+Isso garante que todos tenham a mesma sequência de jogas. Crie um TAD `dado.c` e `dado.h` e coloque a função nele.
 
-- [x] Compilação do código
-- [x] Comparação das entradas e saída
-- [x] Vazamento de memória
-- [x] Adequação em relação à construção do TAD (quando houver)
+Qualquer dúvida ou problema, entre em contato com os monitores e/ou professores.
 
-Cada exercício terá uma especificação indicando como a correção automática deverá ser realizada.
 
-O script encontra-se disponível em: https://github.com/prog-II-ufes/script-de-correcao
-
-Após baixar, basta copiar o script para a raiz do diretório e executá-lo.
-
-## Bugs e sugestões
-Como este é um repositório em construção, é possível que você encontre algum bug ou tenha alguma sugestão de melhoria. Neste caso, por favor, entre em contato com os monitores ou professores da disciplina.
-# Jogo_void-prog2-
