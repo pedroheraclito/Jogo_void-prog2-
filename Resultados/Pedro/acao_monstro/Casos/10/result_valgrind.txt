@@ -1,0 +1,15 @@
+==77224== Memcheck, a memory error detector
+==77224== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==77224== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==77224== Command: Resultados/Pedro/acao_monstro/prog Resultados/Pedro/acao_monstro/Casos/10
+==77224== Parent PID: 77223
+==77224== 
+==77224== 
+==77224== HEAP SUMMARY:
+==77224==     in use at exit: 0 bytes in 0 blocks
+==77224==   total heap usage: 50 allocs, 50 frees, 10,180 bytes allocated
+==77224== 
+==77224== All heap blocks were freed -- no leaks are possible
+==77224== 
+==77224== For lists of detected and suppressed errors, rerun with: -s
+==77224== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
