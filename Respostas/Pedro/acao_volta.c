@@ -25,19 +25,16 @@ Volta *leVolta()
 int executaVolta(void *dado, Jogador *j)
 {
     Volta *v = (Volta *)dado;
-    int posfinal = obtemPosicaoJogador(j) - v->n;
-    if (posfinal < 0)
-    {
-        posfinal = 0;
-    }
-    definePosicaoJogador(j, posfinal);
-    return 0;
+
+    return -v->n;
 }
-void ImprimeVolta(void *dado){
+void ImprimeVolta(void *dado)
+{
     Volta *v = (Volta *)dado;
-    printf("VOLTA %d",v->n);
+    printf("VOLTA %d", v->n);
 }
-void desalocaVolta(void *dado){
+void desalocaVolta(void *dado)
+{
     Volta *v = (Volta *)dado;
     free(v);
 }

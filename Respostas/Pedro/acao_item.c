@@ -24,7 +24,7 @@ Item *leItem()
     char nome[100];
     int preco;
     int bonus;
-    scanf(" %s %d %d", nome, preco, bonus);
+    scanf(" %s %d %d", nome, &preco,&bonus);
 
     return criaItem(nome, preco, bonus);
 }
@@ -41,7 +41,7 @@ int executaItem(void *dado, Jogador *j)
 void ImprimeItem(void *dado)
 {
     Item *it = (Item *)dado;
-    printf("%s (P:%d F:+%d)", it->nome, it->preco, it->bonus);
+    printf("ITEM %s (P:%d F:+%d)", it->nome, it->preco, it->bonus);
 }
 void desalocaItem(void *dado)
 {
