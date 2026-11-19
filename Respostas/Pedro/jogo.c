@@ -53,10 +53,10 @@ void RolagemJogo(Jogo *g, int n)
     {
 
         int destino = obtemPosicaoJogador(g->jogadores[g->vezdajogada]) + RolaDado();
-        moveJogadorMapa(g->mapa, g->jogadores[g->vezdajogada], destino);
-        if (obtemPosicaoJogador(g->jogadores[g->vezdajogada]) >= obtemPosicaoFimMapa(g->mapa))
+        if (destino >= obtemPosicaoFimMapa(g->mapa))
         {
             g->vencedor = g->jogadores[g->vezdajogada];
+            moveJogadorMapa(g->mapa, g->jogadores[g->vezdajogada], obtemPosicaoFimMapa(g->mapa));
             break;
         }
 
@@ -104,10 +104,15 @@ void imprimeRelatorioJogo(Jogo *g) // RELATORIO
 void imprimeRankingJogo(Jogo *g) // RANKING
 {
     printf("=========== RANKING ===========\n");
-    qsort(g->jogadores, g->qtdjogadores, sizeof(Jogador *), comparaOrdJogador);
+    Jogador **jogadorcpy=(Jogador **)calloc(g->qtdjogadores, sizeof(Jogador *));
     for (int i = 0; i < g->qtdjogadores; i++)
     {
-        printRankingJogador(g->jogadores[i], i + 1);
+        jogadorcpy[i]=g->jogadores[i];
+    }
+        qsort(g->jogadores, g->qtdjogadores, sizeof(Jogador *), comparaOrdJogador);
+    for (int i = 0; i < g->qtdjogadores; i++)
+    {
+        printRankingJogador(jogadorcpy[i], i + 1);
     }
     printf("===============================\n");
 }
