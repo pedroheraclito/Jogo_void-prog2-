@@ -23,31 +23,51 @@ Jogo *CriaJogo(Mapa *m)
 
     return j;
 }
-void atuanacasa(Jogo *g, Jogador *j, int destino)
+void atuanacasa(Jogo *g, Jogador *j, int destino,int executaAcao)
 {
-    Jogador *ocupante = obtemOcupanteCelula(obtemCelulaMapa(g->mapa, destino));
-    if (destino == obtemPosicaoJogador(ocupante) && ocupante!=NULL )
-    {
-        
-        if (venceDisputaJogador(j, ocupante))
-        {
-            recuaJogadorMapa(g->mapa, ocupante, destino);
-            moveJogadorMapa(g->mapa, j, destino);
-        }
-        else
-        {
-            recuaJogadorMapa(g->mapa, j, destino);
-        }
-    }
-    else if (destino >= obtemPosicaoFimMapa(g->mapa))
+    if (destino >= obtemPosicaoFimMapa(g->mapa) && g->vencedor==NULL)
     {
         g->vencedor = g->jogadores[g->vezdajogada];
         moveJogadorMapa(g->mapa, j, obtemPosicaoFimMapa(g->mapa));
         return;
     }
+    if (destino < 0)
+    {
+        destino = 0;
+    }
+    Jogador *ocupante = obtemOcupanteMapa(g->mapa, destino);
+    if (ocupante != NULL)
+    {
+
+        if (venceDisputaJogador(j, ocupante))
+        {
+            moveJogadorMapa(g->mapa, j, destino);
+            recuaJogadorMapa(g->mapa, ocupante, destino);
+            incrementaDisputasVencidasJogador(j);
+        }
+        else
+        {
+            retiraJogadorMapa(g->mapa, j); //PARA QUE ELE NAO CONFLITE COM ELE MESMo
+            recuaJogadorMapa(g->mapa, j, destino);
+            incrementaDisputasVencidasJogador(ocupante);
+            return;
+        }
+    }
     else
     {
         moveJogadorMapa(g->mapa, j, destino);
+    }
+    if (executaAcao)
+    {
+        int r = executaAcaoCelula(obtemCelulaMapa(g->mapa, destino), j);
+        if (r == RECUO_CELULA)
+        {
+            recuaJogadorMapa(g->mapa, j, destino);
+        }
+        else if (r != 0)
+        {
+            atuanacasa(g, j, destino + r, 0);
+        }
     }
 }
 void jogada(Jogo *g, Jogador *j)
@@ -58,7 +78,8 @@ void jogada(Jogo *g, Jogador *j)
     }
 
     int destino = obtemPosicaoJogador(g->jogadores[g->vezdajogada]) + RolaDado();
-    atuanacasa(g, j, destino);
+    atuanacasa(g, j, destino,1);
+    incrementaJogadasJogador(j);
 
     // 3. destino chegou ao Fim?  -> limita, move, registra vencedor, return
     // 4. a casa de destino tem ocupante?  -> disputa (quem perde recua)
@@ -148,37 +169,34 @@ void imprimeRankingJogo(Jogo *g) // RANKING
         printRankingJogador(jogadorcpy[i], i + 1);
     }
     printf("===============================\n");
+    free(jogadorcpy);
 }
 
 void imprimeEstadoJogo(Jogo *g) // ESTADO
 {
     printf("=========== ESTADO ============\n");
-    printf("[INICIO] ");
+    printf("[INICIO]");
     int cont = 0, cont2 = 0;
     for (int i = 0; i < g->qtdjogadores; i++)
     {
-        if (cont)
+        if (cont  && obtemPosicaoJogador(g->jogadores[i]) == 0 )
         {
             printf(", %s", obtemNomeJogador(g->jogadores[i]));
         }
         if (obtemPosicaoJogador(g->jogadores[i]) == 0 && cont == 0)
         {
-            printf("<- %s", obtemNomeJogador(g->jogadores[i]));
+            printf(" <- %s", obtemNomeJogador(g->jogadores[i]));
             cont = 1;
         }
     }
     printf("\n");
     imprimeCelulasMapa(g->mapa);
-    printf("[FIM] ");
+    printf("[FIM]");
     for (int i = 0; i < g->qtdjogadores; i++)
     {
-        if (cont2)
-        {
-            printf(", %s", obtemNomeJogador(g->jogadores[i]));
-        }
         if (obtemPosicaoJogador(g->jogadores[i]) == obtemPosicaoFimMapa(g->mapa) && cont2 == 0)
         {
-            printf("<- %s", obtemNomeJogador(g->jogadores[i]));
+            printf(" <- %s", obtemNomeJogador(g->jogadores[i]));
             cont2 = 1;
         }
     }
@@ -190,7 +208,7 @@ void imprimeEstadoJogo(Jogo *g) // ESTADO
     }
     if (g->vencedor != NULL)
     {
-        printf("- Situacao:VENCEDOR %s\n", obtemNomeJogador(g->vencedor));
+        printf("- Situacao: VENCEDOR %s\n", obtemNomeJogador(g->vencedor));
     }
     else
     {

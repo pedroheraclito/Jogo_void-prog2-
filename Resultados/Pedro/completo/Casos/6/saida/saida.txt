@@ -8,13 +8,13 @@
 [6] VOLTA 2
 [7] MONSTRO GOLEM (F:3 XP:20)
 [8] OURO 7
-[FIM] 
+[FIM]
 -------------------------------
 - SOLO: casa 0 | forca 1 | xp 0 | ouro 0
 - Situacao: EM ANDAMENTO
 ===============================
 =========== ESTADO ============
-[INICIO] <- SOLO
+[INICIO]
 [1] OURO 5
 [2] MONSTRO SLIME (F:1 XP:3)
 [3] VAZIA
@@ -23,13 +23,13 @@
 [6] VOLTA 2
 [7] MONSTRO GOLEM (F:3 XP:20)
 [8] OURO 7
-[FIM] 
+[FIM] <- SOLO
 -------------------------------
-- SOLO: casa 0 | forca 1 | xp 0 | ouro 0
-- Situacao: EM ANDAMENTO
+- SOLO: casa 9 | forca 1 | xp 0 | ouro 5
+- Situacao: VENCEDOR SOLO
 ===============================
 =========== ESTADO ============
-[INICIO] <- SOLO
+[INICIO]
 [1] OURO 5
 [2] MONSTRO SLIME (F:1 XP:3)
 [3] VAZIA
@@ -38,13 +38,13 @@
 [6] VOLTA 2
 [7] MONSTRO GOLEM (F:3 XP:20)
 [8] OURO 7
-[FIM] 
+[FIM] <- SOLO
 -------------------------------
-- SOLO: casa 0 | forca 1 | xp 0 | ouro 0
-- Situacao: EM ANDAMENTO
+- SOLO: casa 9 | forca 1 | xp 0 | ouro 5
+- Situacao: VENCEDOR SOLO
 ===============================
 =========== ESTADO ============
-[INICIO] <- SOLO
+[INICIO]
 [1] OURO 5
 [2] MONSTRO SLIME (F:1 XP:3)
 [3] VAZIA
@@ -53,21 +53,21 @@
 [6] VOLTA 2
 [7] MONSTRO GOLEM (F:3 XP:20)
 [8] OURO 7
-[FIM] 
+[FIM] <- SOLO
 -------------------------------
-- SOLO: casa 0 | forca 1 | xp 0 | ouro 0
-- Situacao: EM ANDAMENTO
+- SOLO: casa 9 | forca 1 | xp 0 | ouro 5
+- Situacao: VENCEDOR SOLO
 ===============================
 =========== RANKING ===========
-1. SOLO (DOURADO) | casa 0 | forca 1 | xp 0
+1. SOLO (DOURADO) | casa 9 | forca 1 | xp 0
 ===============================
 ========= RELATORIO ===========
 - Celulas do mapa: 8
 - Jogadores: 1
-- Jogadas totais: 0
+- Jogadas totais: 3
 - Disputas: 0
 - Monstros derrotados: 0
-- Situacao: EM ANDAMENTO
+- Situacao: VENCEDOR SOLO
 -------------------------------
-- SOLO: jogadas 0 | disputas vencidas 0 | forca 1 | xp 0 | ouro 0
+- SOLO: jogadas 3 | disputas vencidas 0 | forca 1 | xp 0 | ouro 5
 ===============================

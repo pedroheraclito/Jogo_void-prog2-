@@ -31,7 +31,7 @@ void Looprincipal(Jogo *g)
     char tipo[50];
     while (1)
     {
-        scanf(" %[^\n]\n", tipo);
+        scanf(" %s\n", tipo);
         if (strcmp("J", tipo) == 0)
         {
             leJogadorJogo(g);

@@ -1,15 +1,15 @@
-==795542== Memcheck, a memory error detector
-==795542== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
-==795542== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
-==795542== Command: Resultados/Pedro/acao_monstro/prog Resultados/Pedro/acao_monstro/Casos/4
-==795542== Parent PID: 795541
-==795542== 
-==795542== 
-==795542== HEAP SUMMARY:
-==795542==     in use at exit: 0 bytes in 0 blocks
-==795542==   total heap usage: 57 allocs, 57 frees, 10,428 bytes allocated
-==795542== 
-==795542== All heap blocks were freed -- no leaks are possible
-==795542== 
-==795542== For lists of detected and suppressed errors, rerun with: -s
-==795542== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)
+==103715== Memcheck, a memory error detector
+==103715== Copyright (C) 2002-2022, and GNU GPL'd, by Julian Seward et al.
+==103715== Using Valgrind-3.22.0 and LibVEX; rerun with -h for copyright info
+==103715== Command: Resultados/Pedro/acao_monstro/prog Resultados/Pedro/acao_monstro/Casos/4
+==103715== Parent PID: 103714
+==103715== 
+==103715== 
+==103715== HEAP SUMMARY:
+==103715==     in use at exit: 0 bytes in 0 blocks
+==103715==   total heap usage: 57 allocs, 57 frees, 10,428 bytes allocated
+==103715== 
+==103715== All heap blocks were freed -- no leaks are possible
+==103715== 
+==103715== For lists of detected and suppressed errors, rerun with: -s
+==103715== ERROR SUMMARY: 0 errors from 0 contexts (suppressed: 0 from 0)

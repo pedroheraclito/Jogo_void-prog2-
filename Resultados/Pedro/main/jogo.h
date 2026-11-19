@@ -10,5 +10,5 @@ void imprimeRankingJogo(Jogo *g);
 void imprimeEstadoJogo(Jogo *g);
 void desalocaJogo(Jogo *g);
 void jogada(Jogo *g, Jogador *j);
-void atuanacasa(Jogo *g,Jogador *j,int destino);
+void atuanacasa(Jogo *g,Jogador *j,int destino,int executaAcao);
 #endif
