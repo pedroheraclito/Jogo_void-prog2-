@@ -18,12 +18,10 @@ Vazia *leVazia()
 }
 int executaVazia(void *dado, Jogador *j)
 {
-    Vazia *v = (Vazia *)dado;
     return 0;
 }
 void ImprimeVazia(void *dado)
 {
-    Vazia *v = (Vazia *)dado;
     printf("VAZIA");
 }
 void desalocaVazia(void *dado)

@@ -19,6 +19,9 @@ int main()
     Mapa *m = criaMapa();
     Lecelulasmapa(m);
     Jogo *g = CriaJogo(m);
+    Looprincipal(g);
+    desalocaJogo(g);
+    desalocaMapa(m);
     return 0;
 }
 
@@ -31,7 +34,7 @@ void Looprincipal(Jogo *g)
         scanf(" %[^\n]\n", tipo);
         if (strcmp("J", tipo) == 0)
         {
-           leJogadorJogo(g);
+            leJogadorJogo(g);
         }
         else if (strcmp("ESTADO", tipo) == 0)
         {
@@ -53,6 +56,9 @@ void Looprincipal(Jogo *g)
         else if (strcmp("F", tipo) == 0)
         {
             break;
+        }else if (strcmp("E", tipo) == 0)
+        {
         }
+        
     }
 }

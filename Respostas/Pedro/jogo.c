@@ -23,10 +23,43 @@ Jogo *CriaJogo(Mapa *m)
 
     return j;
 }
+void atuanacasa(Jogo *g, Jogador *j, int destino)
+{
+    Jogador *ocupante = obtemOcupanteCelula(obtemCelulaMapa(g->mapa, destino));
+    if (destino == obtemPosicaoJogador(ocupante) && ocupante!=NULL )
+    {
+        
+        if (venceDisputaJogador(j, ocupante))
+        {
+            recuaJogadorMapa(g->mapa, ocupante, destino);
+            moveJogadorMapa(g->mapa, j, destino);
+        }
+        else
+        {
+            recuaJogadorMapa(g->mapa, j, destino);
+        }
+    }
+    else if (destino >= obtemPosicaoFimMapa(g->mapa))
+    {
+        g->vencedor = g->jogadores[g->vezdajogada];
+        moveJogadorMapa(g->mapa, j, obtemPosicaoFimMapa(g->mapa));
+        return;
+    }
+    else
+    {
+        moveJogadorMapa(g->mapa, j, destino);
+    }
+}
 void jogada(Jogo *g, Jogador *j)
 {
-    // 1. conta a jogada do jogador
-    // 2. destino = posição atual + RolaDado()
+    if (g->vencedor != NULL)
+    {
+        return;
+    }
+
+    int destino = obtemPosicaoJogador(g->jogadores[g->vezdajogada]) + RolaDado();
+    atuanacasa(g, j, destino);
+
     // 3. destino chegou ao Fim?  -> limita, move, registra vencedor, return
     // 4. a casa de destino tem ocupante?  -> disputa (quem perde recua)
     // 5. move o jogador, executa a ação, trata o valor que ela devolveu
@@ -57,17 +90,9 @@ void leJogadorJogo(Jogo *g)
 void RolagemJogo(Jogo *g, int n)
 {
 
-    for (int i = 0; i < n && g->vencedor==NULL; i++)
+    for (int i = 0; i < n && g->vencedor == NULL; i++)
     {
-
-        int destino = obtemPosicaoJogador(g->jogadores[g->vezdajogada]) + RolaDado();
-        if (destino >= obtemPosicaoFimMapa(g->mapa))
-        {
-            g->vencedor = g->jogadores[g->vezdajogada];
-            moveJogadorMapa(g->mapa, g->jogadores[g->vezdajogada], obtemPosicaoFimMapa(g->mapa));
-            break;
-        }
-
+        jogada(g, g->jogadores[g->vezdajogada]);
         if (g->vezdajogada == g->qtdjogadores - 1)
         {
             g->vezdajogada = 0;
@@ -112,12 +137,12 @@ void imprimeRelatorioJogo(Jogo *g) // RELATORIO
 void imprimeRankingJogo(Jogo *g) // RANKING
 {
     printf("=========== RANKING ===========\n");
-    Jogador **jogadorcpy=(Jogador **)calloc(g->qtdjogadores, sizeof(Jogador *));
+    Jogador **jogadorcpy = (Jogador **)calloc(g->qtdjogadores, sizeof(Jogador *));
     for (int i = 0; i < g->qtdjogadores; i++)
     {
-        jogadorcpy[i]=g->jogadores[i];
+        jogadorcpy[i] = g->jogadores[i];
     }
-        qsort(g->jogadores, g->qtdjogadores, sizeof(Jogador *), comparaOrdJogador);
+    qsort(jogadorcpy, g->qtdjogadores, sizeof(Jogador *), comparaOrdJogador);
     for (int i = 0; i < g->qtdjogadores; i++)
     {
         printRankingJogador(jogadorcpy[i], i + 1);
@@ -180,7 +205,6 @@ void desalocaJogo(Jogo *g)
     {
         desalocaJogador(g->jogadores[i]);
     }
-    desalocaMapa(g->mapa);
     free(g->jogadores);
     free(g);
 }

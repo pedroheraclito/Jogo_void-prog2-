@@ -23,10 +23,10 @@ CHECKANDO OS ARQUIVOS DO ALUNO:
  - Arquivo esperado 'Respostas/Pedro/celula.h' encontrado!
  - Arquivo esperado 'Respostas/Pedro/jogador.c' encontrado!
  - Arquivo esperado 'Respostas/Pedro/jogador.h' encontrado!
- - Arquivo esperado 'Respostas/Pedro/main.c' não encontrado!
+ - Arquivo esperado 'Respostas/Pedro/main.c' encontrado!
  - Arquivo esperado 'Respostas/Pedro/mapa.c' encontrado!
  - Arquivo esperado 'Respostas/Pedro/mapa.h' encontrado!
- - Arquivos esperados enviados: Faltando!
+ - Arquivos esperados enviados: Ok!
 
 COPIANDO OS ARQUIVOS PARA A PASTA DE RESULTADO DO ALUNO:
  - Pasta main:
@@ -71,10 +71,43 @@ COPIANDO OS ARQUIVOS PARA A PASTA DE RESULTADO DO ALUNO:
  - Removendo o acao_monstro.o do professor da pasta Resultados/Pedro/acao_monstro
  - Copiando o Respostas/Pedro/acao_monstro.c do aluno para a pasta Resultados/Pedro/acao_monstro
  - Copiando Arquivos Extras do Aluno:
+ - Copiando Respostas/Pedro/acao_avanca.c para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_avanca.c para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/acao_item.c para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_item.c para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/acao_ouro.c para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_ouro.c para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/acao_vazia.c para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_vazia.c para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/acao_volta.c para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_volta.c para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/dado.c para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/dado.c para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/jogo.c para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/jogo.c para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/lemapa.c para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/lemapa.c para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/acao_avanca.h para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_avanca.h para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/acao_item.h para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_item.h para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/acao_ouro.h para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_ouro.h para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/acao_vazia.h para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_vazia.h para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/acao_volta.h para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_volta.h para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/dado.h para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/dado.h para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/jogo.h para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/jogo.h para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/lemapa.h para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/lemapa.h para Resultados/Pedro/completo
  - Arquivos copiados: ok!
 
 COMPILANDO OS ARQUIVOS NA PASTA DE RESULTADO DO ALUNO:
- - Erro de compilação! Verifique os arquivos da pasta main.
+ - Compilação dos arquivos do aluno na pasta main ok!
+ - Arquivo de output gerado: Resultados/Pedro/main/result_compilation.txt
  - Compilação dos arquivos do aluno na pasta completo ok!
  - Arquivo de output gerado: Resultados/Pedro/completo/result_compilation.txt
  - Compilação dos arquivos do aluno na pasta jogador ok!
@@ -85,18 +118,16 @@ COMPILANDO OS ARQUIVOS NA PASTA DE RESULTADO DO ALUNO:
  - Arquivo de output gerado: Resultados/Pedro/celula/result_compilation.txt
  - Compilação dos arquivos do aluno na pasta acao_monstro ok!
  - Arquivo de output gerado: Resultados/Pedro/acao_monstro/result_compilation.txt
- - Arquivos Compilados: Erro!: 1 arquivos com erros de compilacao.
-
  - Arquivos Compilados: ok!
 
 LINKANDO OS ARQUIVOS COMPILADOS:
  - Pasta main:
  - Gerando o binário prog linkando com o(s) arquivo(s) main/*.o
- - Arquivos Linkados: Erro! Binário prog não gerado.
+ - Arquivos Linkados: Ok! Binário prog gerado com sucesso.
  - Arquivo de output gerado: Resultados/Pedro/main/result_linking.txt
  - Pasta completo:
  - Gerando o binário prog linkando com o(s) arquivo(s) completo/*.o
- - Arquivos Linkados: Erro! Binário prog não gerado.
+ - Arquivos Linkados: Ok! Binário prog gerado com sucesso.
  - Arquivo de output gerado: Resultados/Pedro/completo/result_linking.txt
  - Pasta jogador:
  - Gerando o binário prog linkando com o(s) arquivo(s) jogador/*.o
@@ -114,89 +145,108 @@ LINKANDO OS ARQUIVOS COMPILADOS:
  - Gerando o binário prog linkando com o(s) arquivo(s) acao_monstro/*.o
  - Arquivos Linkados: Ok! Binário prog gerado com sucesso.
  - Arquivo de output gerado: Resultados/Pedro/acao_monstro/result_linking.txt
- - Arquivos Linkados: Erro! 2 arquivos com erros de linkagem.
 
 EXECUTANDO O VALGRIND EM CADA CASO:
  - Pasta main / Caso 1:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/main/Casos/1/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 48, frees: 47, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta main / Caso 10:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/main/Casos/10/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 48, frees: 47, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta main / Caso 2:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/main/Casos/2/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 56, frees: 53, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta main / Caso 3:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/main/Casos/3/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 37, frees: 35, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta main / Caso 4:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/main/Casos/4/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 49, frees: 47, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta main / Caso 5:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/main/Casos/5/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 63, frees: 61, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta main / Caso 6:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/main/Casos/6/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 32, frees: 31, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta main / Caso 7:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/main/Casos/7/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 13, frees: 12, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta main / Caso 8:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/main/Casos/8/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 49, frees: 45, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta main / Caso 9:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/main/Casos/9/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 148, frees: 141, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Nota para a pasta main (máximo 7.0) - 0 de 100 - 0% de 7.0: 0.
  -----
  - Pasta completo / Caso 1:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/completo/Casos/1/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 48, frees: 47, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta completo / Caso 10:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/completo/Casos/10/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 48, frees: 47, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta completo / Caso 2:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/completo/Casos/2/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 56, frees: 53, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta completo / Caso 3:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/completo/Casos/3/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 37, frees: 35, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta completo / Caso 4:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/completo/Casos/4/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 49, frees: 47, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta completo / Caso 5:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/completo/Casos/5/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 63, frees: 61, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta completo / Caso 6:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/completo/Casos/6/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 32, frees: 31, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta completo / Caso 7:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/completo/Casos/7/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 13, frees: 12, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta completo / Caso 8:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/completo/Casos/8/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 49, frees: 45, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Pasta completo / Caso 9:
- - Valgrind: Incorreto! Verifique se o binário prog foi gerado corretamente. Ou se o Valgrind está instalado.
+ - Arquivo de output gerado: Resultados/Pedro/completo/Casos/9/result_valgrind.txt.
+ - Valgrind: Incorreto! allocs: 148, frees: 141, errors: 1 | Desconto do valgrind 30.00%
  - Resultado para o saida.txt: Incorreto! Peso: 0.0
  - Nota para o Caso (soma dos pesos): 0 (soma total) - 30.0% (desconto do valgrind) = 0 de 10 pontos.
  - Nota para a pasta completo (máximo 0) - 0 de 100 - 0% de 0: 0.
@@ -416,9 +466,9 @@ RESULTADOS FINAIS
 
 ----------------------------------------------------------------------------
 Aluno: Pedro
- - Arquivos Esperados Corretos: 8 de 9
- - Pastas Compiladas Corretamente: 5 de 6 
- - Pastas Linkadas Corretamente: 4 de 6
+ - Arquivos Esperados Corretos: 9 de 9
+ - Pastas Compiladas Corretamente: 6 de 6 
+ - Pastas Linkadas Corretamente: 6 de 6
  - Teste main
  - Resultados corretos: 0 de 10
  - Valgrinds corretos: 0 de 10

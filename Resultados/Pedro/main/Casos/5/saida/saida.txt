@@ -1,1 +1,142 @@
-valgrind: Resultados/Pedro/main/prog: No such file or directory
+=========== ESTADO ============
+[INICIO] <- GUERREIRO, MAGO, LADINO, ARQUEIRO
+[1] OURO 15
+[2] OURO 8
+[3] ITEM ADAGA (P:5 F:+1)
+[4] MONSTRO LOBO (F:4 XP:15)
+[5] OURO 12
+[6] ITEM ESCUDO (P:20 F:+3)
+[7] MONSTRO TROLL (F:7 XP:30)
+[8] VAZIA
+[9] ITEM MACHADO (P:15 F:+4)
+[10] MONSTRO OGRO (F:8 XP:40)
+[11] OURO 30
+[12] ITEM ARCO (P:10 F:+2)
+[13] MONSTRO HIDRA (F:10 XP:80)
+[14] VAZIA
+[15] MONSTRO DRAGAO (F:12 XP:100)
+[16] VAZIA
+[FIM] 
+-------------------------------
+- GUERREIRO: casa 0 | forca 4 | xp 0 | ouro 0
+- MAGO: casa 0 | forca 2 | xp 0 | ouro 0
+- LADINO: casa 0 | forca 3 | xp 0 | ouro 0
+- ARQUEIRO: casa 0 | forca 3 | xp 0 | ouro 0
+- Situacao: EM ANDAMENTO
+===============================
+=========== ESTADO ============
+[INICIO] <- GUERREIRO, MAGO, LADINO, ARQUEIRO
+[1] OURO 15
+[2] OURO 8
+[3] ITEM ADAGA (P:5 F:+1)
+[4] MONSTRO LOBO (F:4 XP:15)
+[5] OURO 12
+[6] ITEM ESCUDO (P:20 F:+3)
+[7] MONSTRO TROLL (F:7 XP:30)
+[8] VAZIA
+[9] ITEM MACHADO (P:15 F:+4)
+[10] MONSTRO OGRO (F:8 XP:40)
+[11] OURO 30
+[12] ITEM ARCO (P:10 F:+2)
+[13] MONSTRO HIDRA (F:10 XP:80)
+[14] VAZIA
+[15] MONSTRO DRAGAO (F:12 XP:100)
+[16] VAZIA
+[FIM] 
+-------------------------------
+- GUERREIRO: casa 0 | forca 4 | xp 0 | ouro 0
+- MAGO: casa 0 | forca 2 | xp 0 | ouro 0
+- LADINO: casa 0 | forca 3 | xp 0 | ouro 0
+- ARQUEIRO: casa 0 | forca 3 | xp 0 | ouro 0
+- Situacao: EM ANDAMENTO
+===============================
+========= RELATORIO ===========
+- Celulas do mapa: 16
+- Jogadores: 4
+- Jogadas totais: 0
+- Disputas: 0
+- Monstros derrotados: 0
+- Situacao: EM ANDAMENTO
+-------------------------------
+- GUERREIRO: jogadas 0 | disputas vencidas 0 | forca 4 | xp 0 | ouro 0
+- MAGO: jogadas 0 | disputas vencidas 0 | forca 2 | xp 0 | ouro 0
+- LADINO: jogadas 0 | disputas vencidas 0 | forca 3 | xp 0 | ouro 0
+- ARQUEIRO: jogadas 0 | disputas vencidas 0 | forca 3 | xp 0 | ouro 0
+===============================
+=========== ESTADO ============
+[INICIO] <- GUERREIRO, MAGO, LADINO, ARQUEIRO
+[1] OURO 15
+[2] OURO 8
+[3] ITEM ADAGA (P:5 F:+1)
+[4] MONSTRO LOBO (F:4 XP:15)
+[5] OURO 12
+[6] ITEM ESCUDO (P:20 F:+3)
+[7] MONSTRO TROLL (F:7 XP:30)
+[8] VAZIA
+[9] ITEM MACHADO (P:15 F:+4)
+[10] MONSTRO OGRO (F:8 XP:40)
+[11] OURO 30
+[12] ITEM ARCO (P:10 F:+2)
+[13] MONSTRO HIDRA (F:10 XP:80)
+[14] VAZIA
+[15] MONSTRO DRAGAO (F:12 XP:100)
+[16] VAZIA
+[FIM] 
+-------------------------------
+- GUERREIRO: casa 0 | forca 4 | xp 0 | ouro 0
+- MAGO: casa 0 | forca 2 | xp 0 | ouro 0
+- LADINO: casa 0 | forca 3 | xp 0 | ouro 0
+- ARQUEIRO: casa 0 | forca 3 | xp 0 | ouro 0
+- Situacao: EM ANDAMENTO
+===============================
+=========== RANKING ===========
+1. GUERREIRO (VERMELHO) | casa 0 | forca 4 | xp 0
+2. ARQUEIRO (AMARELO) | casa 0 | forca 3 | xp 0
+3. LADINO (VERDE) | casa 0 | forca 3 | xp 0
+4. MAGO (AZUL) | casa 0 | forca 2 | xp 0
+===============================
+=========== ESTADO ============
+[INICIO] <- GUERREIRO, MAGO, LADINO, ARQUEIRO
+[1] OURO 15
+[2] OURO 8
+[3] ITEM ADAGA (P:5 F:+1)
+[4] MONSTRO LOBO (F:4 XP:15)
+[5] OURO 12
+[6] ITEM ESCUDO (P:20 F:+3)
+[7] MONSTRO TROLL (F:7 XP:30)
+[8] VAZIA
+[9] ITEM MACHADO (P:15 F:+4)
+[10] MONSTRO OGRO (F:8 XP:40)
+[11] OURO 30
+[12] ITEM ARCO (P:10 F:+2)
+[13] MONSTRO HIDRA (F:10 XP:80)
+[14] VAZIA
+[15] MONSTRO DRAGAO (F:12 XP:100)
+[16] VAZIA
+[FIM] 
+-------------------------------
+- GUERREIRO: casa 0 | forca 4 | xp 0 | ouro 0
+- MAGO: casa 0 | forca 2 | xp 0 | ouro 0
+- LADINO: casa 0 | forca 3 | xp 0 | ouro 0
+- ARQUEIRO: casa 0 | forca 3 | xp 0 | ouro 0
+- Situacao: EM ANDAMENTO
+===============================
+=========== RANKING ===========
+1. GUERREIRO (VERMELHO) | casa 0 | forca 4 | xp 0
+2. ARQUEIRO (AMARELO) | casa 0 | forca 3 | xp 0
+3. LADINO (VERDE) | casa 0 | forca 3 | xp 0
+4. MAGO (AZUL) | casa 0 | forca 2 | xp 0
+===============================
+========= RELATORIO ===========
+- Celulas do mapa: 16
+- Jogadores: 4
+- Jogadas totais: 0
+- Disputas: 0
+- Monstros derrotados: 0
+- Situacao: EM ANDAMENTO
+-------------------------------
+- GUERREIRO: jogadas 0 | disputas vencidas 0 | forca 4 | xp 0 | ouro 0
+- MAGO: jogadas 0 | disputas vencidas 0 | forca 2 | xp 0 | ouro 0
+- LADINO: jogadas 0 | disputas vencidas 0 | forca 3 | xp 0 | ouro 0
+- ARQUEIRO: jogadas 0 | disputas vencidas 0 | forca 3 | xp 0 | ouro 0
+===============================
