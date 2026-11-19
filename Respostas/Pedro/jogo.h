@@ -9,5 +9,6 @@ void imprimeRelatorioJogo(Jogo *g);
 void imprimeRankingJogo(Jogo *g);
 void imprimeEstadoJogo(Jogo *g);
 void desalocaJogo(Jogo *g);
+void jogada(Jogo *g, Jogador *j);
 
 #endif

@@ -23,6 +23,14 @@ Jogo *CriaJogo(Mapa *m)
 
     return j;
 }
+void jogada(Jogo *g, Jogador *j)
+{
+    // 1. conta a jogada do jogador
+    // 2. destino = posição atual + RolaDado()
+    // 3. destino chegou ao Fim?  -> limita, move, registra vencedor, return
+    // 4. a casa de destino tem ocupante?  -> disputa (quem perde recua)
+    // 5. move o jogador, executa a ação, trata o valor que ela devolveu
+}
 void leJogadorJogo(Jogo *g)
 {
     g->jogadores = realloc(g->jogadores, (g->qtdjogadores + 1) * sizeof(Jogador *));
@@ -49,7 +57,7 @@ void leJogadorJogo(Jogo *g)
 void RolagemJogo(Jogo *g, int n)
 {
 
-    for (int i = 0; i < n; i++)
+    for (int i = 0; i < n && g->vencedor==NULL; i++)
     {
 
         int destino = obtemPosicaoJogador(g->jogadores[g->vezdajogada]) + RolaDado();
