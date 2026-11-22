@@ -8,11 +8,13 @@
 #include "acao_volta.h"
 #include "acao_ouro.h"
 #include "acao_vazia.h"
+#include "acao_armadilha.h"
+#include "acao_teleporte.h"
 
 void Lecelulasmapa(Mapa *m)
 {
     char com[50];
-   
+
     scanf(" %*[^\n]");
     while (1)
     {
@@ -31,16 +33,25 @@ void Lecelulasmapa(Mapa *m)
         }
         else if (strcmp("VOLTA", com) == 0)
         {
-           insereCelulaMapa(m,leVolta(),executaVolta,ImprimeVolta,desalocaVolta);
+            insereCelulaMapa(m, leVolta(), executaVolta, ImprimeVolta, desalocaVolta);
         }
         else if (strcmp("MONSTRO", com) == 0)
         {
-           insereCelulaMapa(m,leMonstro(),executaMonstro,imprimeMonstro,desalocaMonstro);
+            insereCelulaMapa(m, leMonstro(), executaMonstro, imprimeMonstro, desalocaMonstro);
         }
         else if (strcmp("OURO", com) == 0)
         {
-            insereCelulaMapa(m,leOuro(),executaOuro,ImprimeOuro,desalocaOuro);
+            insereCelulaMapa(m, leOuro(), executaOuro, ImprimeOuro, desalocaOuro);
         }
+        else if (strcmp("ARMADILHA", com) == 0)
+        {
+            insereCelulaMapa(m, leArmadilha(), executaArmadilha, ImprimeArmadilha, desalocaArmadilha);
+        }
+        else if (strcmp("TELEPORTE", com) == 0)
+        {
+            insereCelulaMapa(m, leTeleporte(), executaTeleporte, ImprimeTeleporte, desalocaTeleporte);
+        }
+
         else if (strcmp("FIM", com) == 0)
         {
 
@@ -48,5 +59,4 @@ void Lecelulasmapa(Mapa *m)
             break;
         }
     }
-    
 }
