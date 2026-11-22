@@ -71,6 +71,8 @@ COPIANDO OS ARQUIVOS PARA A PASTA DE RESULTADO DO ALUNO:
  - Removendo o acao_monstro.o do professor da pasta Resultados/Pedro/acao_monstro
  - Copiando o Respostas/Pedro/acao_monstro.c do aluno para a pasta Resultados/Pedro/acao_monstro
  - Copiando Arquivos Extras do Aluno:
+ - Copiando Respostas/Pedro/acao_armadilha.c para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_armadilha.c para Resultados/Pedro/completo
  - Copiando Respostas/Pedro/acao_avanca.c para Resultados/Pedro/main
  - Copiando Respostas/Pedro/acao_avanca.c para Resultados/Pedro/completo
  - Copiando Respostas/Pedro/acao_item.c para Resultados/Pedro/main
@@ -87,6 +89,8 @@ COPIANDO OS ARQUIVOS PARA A PASTA DE RESULTADO DO ALUNO:
  - Copiando Respostas/Pedro/jogo.c para Resultados/Pedro/completo
  - Copiando Respostas/Pedro/lemapa.c para Resultados/Pedro/main
  - Copiando Respostas/Pedro/lemapa.c para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/acao_armadilha.h para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/acao_armadilha.h para Resultados/Pedro/completo
  - Copiando Respostas/Pedro/acao_avanca.h para Resultados/Pedro/main
  - Copiando Respostas/Pedro/acao_avanca.h para Resultados/Pedro/completo
  - Copiando Respostas/Pedro/acao_item.h para Resultados/Pedro/main
