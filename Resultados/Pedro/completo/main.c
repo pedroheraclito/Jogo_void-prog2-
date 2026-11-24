@@ -36,29 +36,32 @@ void Looprincipal(Jogo *g)
         {
             leJogadorJogo(g);
         }
-        else if (strcmp("ESTADO", tipo) == 0)
-        {
-            imprimeEstadoJogo(g);
-        }
+
         else if (strcmp("ROLAGEM", tipo) == 0)
         {
             scanf("%d", &n);
             RolagemJogo(g, n);
         }
-        else if (strcmp("RELATORIO", tipo) == 0)
-        {
-            imprimeRelatorioJogo(g);
-        }
-        else if (strcmp("RANKING", tipo) == 0)
-        {
-            imprimeRankingJogo(g);
-        }
+
         else if (strcmp("F", tipo) == 0)
         {
             break;
-        }else if (strcmp("E", tipo) == 0)
-        {
         }
-        
+        else if (strcmp("E", tipo) == 0)
+        {
+            scanf(" %s\n", tipo);
+            if (strcmp("ESTADO", tipo) == 0)
+            {
+                imprimeEstadoJogo(g);
+            }
+            else if (strcmp("RELATORIO", tipo) == 0)
+            {
+                imprimeRelatorioJogo(g);
+            }
+            else if (strcmp("RANKING", tipo) == 0)
+            {
+                imprimeRankingJogo(g);
+            }
+        }
     }
 }

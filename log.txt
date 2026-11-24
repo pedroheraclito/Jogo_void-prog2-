@@ -87,6 +87,8 @@ COPIANDO OS ARQUIVOS PARA A PASTA DE RESULTADO DO ALUNO:
  - Copiando Respostas/Pedro/jogo.c para Resultados/Pedro/completo
  - Copiando Respostas/Pedro/lemapa.c para Resultados/Pedro/main
  - Copiando Respostas/Pedro/lemapa.c para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/vector.c para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/vector.c para Resultados/Pedro/completo
  - Copiando Respostas/Pedro/acao_avanca.h para Resultados/Pedro/main
  - Copiando Respostas/Pedro/acao_avanca.h para Resultados/Pedro/completo
  - Copiando Respostas/Pedro/acao_item.h para Resultados/Pedro/main
@@ -103,6 +105,8 @@ COPIANDO OS ARQUIVOS PARA A PASTA DE RESULTADO DO ALUNO:
  - Copiando Respostas/Pedro/jogo.h para Resultados/Pedro/completo
  - Copiando Respostas/Pedro/lemapa.h para Resultados/Pedro/main
  - Copiando Respostas/Pedro/lemapa.h para Resultados/Pedro/completo
+ - Copiando Respostas/Pedro/vector.h para Resultados/Pedro/main
+ - Copiando Respostas/Pedro/vector.h para Resultados/Pedro/completo
  - Arquivos copiados: ok!
 
 COMPILANDO OS ARQUIVOS NA PASTA DE RESULTADO DO ALUNO:
@@ -159,7 +163,7 @@ EXECUTANDO O VALGRIND EM CADA CASO:
  - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
  - Pasta main / Caso 2:
  - Arquivo de output gerado: Resultados/Pedro/main/Casos/2/result_valgrind.txt.
- - Valgrind: Ok! allocs: 56, frees: 56, errors: 0 | Desconto do valgrind: 0.0%
+ - Valgrind: Ok! allocs: 54, frees: 54, errors: 0 | Desconto do valgrind: 0.0%
  - Resultado para o saida.txt: Ok! Peso: 10
  - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
  - Pasta main / Caso 3:
@@ -189,7 +193,7 @@ EXECUTANDO O VALGRIND EM CADA CASO:
  - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
  - Pasta main / Caso 8:
  - Arquivo de output gerado: Resultados/Pedro/main/Casos/8/result_valgrind.txt.
- - Valgrind: Ok! allocs: 49, frees: 49, errors: 0 | Desconto do valgrind: 0.0%
+ - Valgrind: Ok! allocs: 48, frees: 48, errors: 0 | Desconto do valgrind: 0.0%
  - Resultado para o saida.txt: Ok! Peso: 10
  - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
  - Pasta main / Caso 9:
@@ -211,7 +215,7 @@ EXECUTANDO O VALGRIND EM CADA CASO:
  - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
  - Pasta completo / Caso 2:
  - Arquivo de output gerado: Resultados/Pedro/completo/Casos/2/result_valgrind.txt.
- - Valgrind: Ok! allocs: 56, frees: 56, errors: 0 | Desconto do valgrind: 0.0%
+ - Valgrind: Ok! allocs: 54, frees: 54, errors: 0 | Desconto do valgrind: 0.0%
  - Resultado para o saida.txt: Ok! Peso: 10
  - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
  - Pasta completo / Caso 3:
@@ -241,7 +245,7 @@ EXECUTANDO O VALGRIND EM CADA CASO:
  - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
  - Pasta completo / Caso 8:
  - Arquivo de output gerado: Resultados/Pedro/completo/Casos/8/result_valgrind.txt.
- - Valgrind: Ok! allocs: 49, frees: 49, errors: 0 | Desconto do valgrind: 0.0%
+ - Valgrind: Ok! allocs: 48, frees: 48, errors: 0 | Desconto do valgrind: 0.0%
  - Resultado para o saida.txt: Ok! Peso: 10
  - Nota para o Caso (soma dos pesos): 10.0 (soma total) - 0% (desconto do valgrind) = 10.00 de 10 pontos.
  - Pasta completo / Caso 9:
